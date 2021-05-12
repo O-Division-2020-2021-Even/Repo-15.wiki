@@ -54,7 +54,7 @@ This smart locker is built using a cardboard which is to be  built into 6 square
 # Reference links to the websites for detailed information
 1.https://www.youtube.com/watch?v=JkJxNkhse64
 
-2. https://www.youtube.com/watch?v=kUqYH8XwclY
+2.https://www.youtube.com/watch?v=kUqYH8XwclY
 
 3.https://www.youtube.com/watch?v=N0RagO8Vxsw
 
