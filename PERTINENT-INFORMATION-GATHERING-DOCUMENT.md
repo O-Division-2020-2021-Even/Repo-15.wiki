@@ -28,3 +28,37 @@ This is a type of locker which is usually use in very large industries to keep p
 ![](https://www.ozonesafes.com/uploads/newcategoryimages/newcategorythumbs/1200779755.230x280%20-%202.jpg)
 
 This is a type of lockers which is usually use in banks and in jewelry shops to secure our precious items. The Safe Deposit Lockers are made with latest technology including laser cutting and CNC programming. The stability and construction of the cabinet is best in its class. They use Solid Core simulation for precision manufacturing which is a unique practice in the industry.
+
+# DIY smart lockers
+
+## 1.smart lockers made of cardboard.
+
+![smart locker made of cardboard](https://i.ytimg.com/vi/JkJxNkhse64/maxresdefault.jpg)
+
+This is one of the security box. Small combination lock box using cardboard. use this as a cash safe or secret storage. It is portable safe box.
+This smart locker can be made by cutting carboards with appropriate dimensions, and sticking their ends(as shown in the video).making a circular dial by pasting a wooden stick at its centre,(3 such dails to be made) Make the inside half of the dials(shown in the video) insert the in the wooden stick. set password at the top of each dial. Align your code number with opening in the inside circle. Making the opening of the safe locker. The refrence link for the above is given below.
+
+## 2. safe locker with smart key
+
+![electric safe locker with smart key](https://i.ytimg.com/vi/kUqYH8XwclY/maxresdefault.jpg)
+
+This is one electric safe locker with a smart key, it is built with a cardboard, dc motor , battery and magnet.
+https://www.youtube.com/watch?v=kUqYH8XwclY
+
+## 3.DIY Arduino RFID safe lock
+
+![smart lockers with arduino](https://i.ytimg.com/vi/N0RagO8Vxsw/maxresdefault.jpg)
+
+This smart locker is built using a cardboard which is to be  built into 6 square pieces, out of which one square piece is used for door. Indicating where to attach RFID and SERVO . aa the sides are to be attached except the front side, the real arduino UNO R3 is used,the common coding is to be done. once the coding is done attach the servo and RFID ,make sure that the wings of the servo catch well, put a card on the RFID to makesure the servo is working well. attach the front face to the box if the servo is working well. make and attach the handle. This is another type of smart locker which has safe security and is portable.
+
+# Reference links to the websites for detailed information
+1.https://www.youtube.com/watch?v=JkJxNkhse64
+
+2. https://www.youtube.com/watch?v=kUqYH8XwclY
+
+3.https://www.youtube.com/watch?v=N0RagO8Vxsw
+
+ 
+
+
+
