@@ -65,7 +65,14 @@ This smart locker is built using a cardboard which is to be  built into 6 square
 |3| Magnet| A magnet is a material or object that produces magnetic field ,a force that pulls on other ferromagnetic material such as iron, steel, nickel ,cobalt |https://en.wikipedia.org/wiki/Magnet
 |4| Battery| A battery is a device that stores chemical energy and converts it to electricity .this is known as electrochemistry and the system that underpins a battery is a called electrochemistry cell|https://www.science.org.au/curious/technology-future/batteries
 
- 
+# Cost estimation:-
 
+|Sl.NO|COMPONENTS|COST|
+|-----|----------|----|
+|1.|Ardunino mega 2560|2,679/-|
+|2.|DC motor|150/-|
+|3.|Magnet|14/-|
+|4.|Battery|336/-|
+|TOTAL||3,179/-|
 
 
