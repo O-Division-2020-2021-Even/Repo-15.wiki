@@ -36,8 +36,8 @@
 
 Design a automatic smart locker which is in square or round shape, is light weight, portable and user friendly. It is used on daily basis.
 
-# 1.3 Identifying client's objectives
-|SL.NO|OBJECTIVES|
+# 1.3 Identifying client's constraints
+|SL.NO|constraints|
 |-----|----------|
 |1|Size of the machine should be 1ft/1ft/1ft|
 |2|Budget of the machine should not be more than 3000 rupees|
@@ -47,3 +47,12 @@ Design a automatic smart locker which is in square or round shape, is light weig
 # Problem definition version 1.2:-
 
 Design a automatic smart locker which is in square or round shape, is light weight, portable and user friendly. It is used on daily basis.Design a locker of size 1ft/1ft/1ft, which should not cost more than 3000 rupees,the machine should be deliverable before three months,in which maximum 2 types of bangles can be stored
+# 1.4 Identifying functions
+|SL.NO|FUNCTIONS|
+|-----|---------|
+|1|The main function of locker is to keep the Bangle safe|
+|2|We want to keep the locker in the cupboard|
+|3|we expect to indicate of robbery an alarm is given|
+|4|The specific thing we don't want to use toxic or harmful materials|
+
+### Design a smart locker which have the main function locker is to keep the bangle safe, we want to keep in the cupboard and we want an alarm to indicate the robbery circumstances and we don.t use toxic and harmful material.
