@@ -21,5 +21,19 @@
 |15.   How many varieties of bangles you want to keep in the locker| 2types| Constraint| 
 
 
+# 1.2 identifying client's objectives
+
+|SL.NO|OBJECTIVES|
+|-----|----------|
+|1|device should be portable|
+|2|machine should be light weight|
+|3|machine should be automatic|
+|4|shape of the machine should be square or round|
+|5|machine should user-friendly|
+|6|machine will used on daily basis|
+
+# problem definition version 1.1:-
+
+Design a automatic smart locker which is in square or round shape, is light weight, portable and user friendly. It is used on daily basis.
 
 
