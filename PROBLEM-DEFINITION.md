@@ -36,4 +36,14 @@
 
 Design a automatic smart locker which is in square or round shape, is light weight, portable and user friendly. It is used on daily basis.
 
+# 1.3 Identifying client's objectives
+|SL.NO|OBJECTIVES|
+|-----|----------|
+|1|Size of the machine should be 1ft/1ft/1ft|
+|2|Budget of the machine should not be more than 3000 rupees|
+|3|Machine should be deliverable within 3 months|
+|4|2 types of bangles can be stored|
 
+# Problem definition version 1.2:-
+
+Design a automatic smart locker which is in square or round shape, is light weight, portable and user friendly. It is used on daily basis.Design a locker of size 1ft/1ft/1ft, which should not cost more than 3000 rupees,the machine should be deliverable before three months,in which maximum 2 types of bangles can be stored
