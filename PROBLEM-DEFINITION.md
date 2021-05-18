@@ -1,6 +1,25 @@
 # Need Statement
 ## Garvit jewelry shop in Hubli needs automatic safe locker to store the jewelry and other ornaments.
 
-1.1 Question and answer
+## 1.1 Question and answer
+| Questions |Answer |Objective/Function/Constraint|
+|-----------|-------|-----------------------------|
+|1.Machine should fix or portable?|Device should be Portable|	Objective|
+|2.What will be the size of the machine?|1ft*1ft*1ft|	Constraint|
+|3.	what will be the maximum weight of the machine?|                        	Lesser the better|	Objective|
+|4.	How u want your machine manual or automatic? |                            	It should be Automatic|	Objective|
+|5.	What is the main function of locker? |                                                 	To keep the Bangles safe.|	Function|
+|6.	Which shape of the locker do you prefer?|                                             	Square or Round|	Objective|
+|7.	Where you want to keep this locker?|                                     	I want to keep it In the cupboard|   	Function|
+|8.	Should the locker be user friendly?|                                                    	Yes|	Objective|
+|9.	What is your budget?|                                                                               	Not more than 3000rupees|	Constraint|
+|10.	Within what time do you want us to deliver locker?|                   	Within 3months|	Constraint|
+|11.	What other feature you are expected?|	 To indicate when box is open forcibly an alarm is given|	Function|
+|12.	Will the product be based on daily basis?|	yes |                                                    Objective|
+|13.	Is there any specific thing you don’t want us to use while making the locker?|	Yes, I would like to say you that please don’t use toxic or harmful materials|	Function|
+|14.	How much capacity the locker should have?| The locker should have the capacity of keeping 1dozen of bangle| Function|
+|15.   How many varieties of bangles you want to keep in the locker| 2types| Constraint| 
+
+
 
 
