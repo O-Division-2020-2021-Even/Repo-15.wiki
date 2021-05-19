@@ -69,10 +69,13 @@ This smart locker is built using a cardboard which is to be  built into 6 square
 
 |Sl.NO|COMPONENTS|COST|
 |-----|----------|----|
-|1.|Ardunino mega 2560|2,679/-|
+|1.|Ardunino mega 2560|1,207/-|
 |2.|DC motor|150/-|
-|3.|Magnet|14/-|
+|3.|Magnet|140/-|
 |4.|Battery|336/-|
-|TOTAL||3,179/-|
+|TOTAL||1833/-|
+## Reference for components price
+1)Amazon
+2)Flipkart 
 
 
