@@ -17,7 +17,7 @@
 |11.	What other feature you are expected?|	 To indicate when box is open forcibly an alarm is given|	Function|
 |12.	Will the product be based on daily basis?|	yes |                                                    Objective|
 |13.	Is there any specific thing you don’t want us to use while making the locker?|	Yes, I would like to say you that please don’t use toxic or harmful materials|	Function|
-|14.	How much capacity the locker should have?| The locker should have the capacity of keeping 1dozen of bangle| Function|
+|14.	How much capacity the locker should have?| The locker should have the capacity of keeping 1dozen of bangle| constraint|
 |15.   How many varieties of bangles you want to keep in the locker| 2types| Constraint| 
 
 
@@ -43,6 +43,7 @@ Design a automatic smart locker which is in square or round shape, is light weig
 |2|Budget of the machine should not be more than 3000 rupees|
 |3|Machine should be deliverable within 3 months|
 |4|2 types of bangles can be stored|
+|5| The locker should have the capacity of keeping 1dozen of bangle|
 
 # Problem definition version 1.2:-
 
